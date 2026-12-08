@@ -1,0 +1,349 @@
+{
+ "file": "Track_B_Technical_AI_Curriculum.xlsx",
+ "sheets": [
+  {
+   "name": "Theory",
+   "sections": [
+    {
+     "sheet": "Theory",
+     "title": "Track B technical AI curriculum: 5–10 years",
+     "note": null,
+     "columns": [
+      {
+       "col": "A",
+       "label": "ID"
+      },
+      {
+       "col": "B",
+       "label": "Technical topic"
+      },
+      {
+       "col": "C",
+       "label": "Concepts to learn"
+      },
+      {
+       "col": "D",
+       "label": "Tools / technologies"
+      }
+     ],
+     "rows": [
+      {
+       "row": 5,
+       "cells": {
+        "A": "T01",
+        "B": "Engineering refresh for AI services",
+        "C": "Python typing, dataclasses, modules and packages. Refresh service boundaries, configuration, errors, Git/PR reviews, SQL indexes/transactions, async I/O and unit/integration tests.",
+        "D": "Python 3; Git; PostgreSQL; pytest; existing stack"
+       }
+      },
+      {
+       "row": 6,
+       "cells": {
+        "A": "T02",
+        "B": "Authenticated document backend",
+        "C": "Typed APIs, dependency injection, JWT/OAuth and authorization. Learn safe uploads, object storage, metadata/migrations, background jobs and status. Understand UI loading/errors and WebSocket progress.",
+        "D": "FastAPI; Pydantic; SQL; object storage; queue; HTTP/WebSockets"
+       }
+      },
+      {
+       "row": 7,
+       "cells": {
+        "A": "T03",
+        "B": "Reliable LLM application design",
+        "C": "Tokens, context, sampling and model choice. Use system/task instructions, examples, decomposition and versioned prompts. Validate structured output and tool calls. Handle streaming, timeout, retry, refusal and fallback.",
+        "D": "Approved model API/mock; JSON Schema; Pydantic; HTTP client"
+       }
+      },
+      {
+       "row": 8,
+       "cells": {
+        "A": "T04",
+        "B": "AI evaluation and regression",
+        "C": "Version cases and separate development/holdout sets. Use exact checks, text rubrics and human review. Measure retrieval, answer support, tool/action accuracy, latency and cost. Inspect repeated-run and grader disagreement.",
+        "D": "pytest/equivalent; evaluation harness; JSON/CSV fixtures"
+       }
+      },
+      {
+       "row": 9,
+       "cells": {
+        "A": "T05",
+        "B": "RAG ingestion and search",
+        "C": "Parse PDF/DOCX/text and understand OCR limits. Compare chunk size/overlap and semantic boundaries. Preserve metadata. Compare embeddings, vector stores, top-k/filtering, hybrid search and reranking.",
+        "D": "Document parser; approved embeddings; PostgreSQL/pgvector or approved store"
+       }
+      },
+      {
+       "row": 10,
+       "cells": {
+        "A": "T06",
+        "B": "Grounding and access-aware data",
+        "C": "Assemble context, cite supporting passages and abstain without evidence. Enforce user/document/tenant access. Version the corpus and test incremental refresh, deletion, stale data and isolation.",
+        "D": "SQL; corpus/index manifest; access filters; citation tests"
+       }
+      },
+      {
+       "row": 11,
+       "cells": {
+        "A": "T07",
+        "B": "Tools and enterprise integration",
+        "C": "Typed tools over APIs, databases, files and enterprise services. Propagate OAuth/service-account/user context. Verify webhook signatures, retries, idempotency, audit events and quotas. Understand MCP/connector boundaries.",
+        "D": "REST/JSON; OAuth; mock ticketing/API; contract tests; MCP awareness"
+       }
+      },
+      {
+       "row": 12,
+       "cells": {
+        "A": "T08",
+        "B": "LangGraph and controlled workflows",
+        "C": "Choose workflow versus agent. Learn state, nodes, edges, routing, loops, short-term memory and checkpoints. Control iterative retrieval, approval/escalation, resume and budgets. Explain multi-agent trade-offs.",
+        "D": "LangGraph; typed state/tools; persistent checkpoints"
+       }
+      },
+      {
+       "row": 13,
+       "cells": {
+        "A": "T09",
+        "B": "Security and reliability controls",
+        "C": "Input/output policy checks, injection defenses, secrets, data protection and least privilege. Test timeouts, bounded backoff, fallback, idempotency, cancellation and circuit-breaker behavior.",
+        "D": "OWASP Gen AI guidance; fault fixtures; server-side controls"
+       }
+      },
+      {
+       "row": 14,
+       "cells": {
+        "A": "T10",
+        "B": "Observability, performance and cost",
+        "C": "Correlate API/retrieval/model/tool traces and versions. Measure latency percentiles and cost per completed task. Compare scoped caching, batching, concurrency and streaming without losing quality or access controls.",
+        "D": "OpenTelemetry/equivalent; structured logs; load-test tool; usage records"
+       }
+      },
+      {
+       "row": 15,
+       "cells": {
+        "A": "T11",
+        "B": "Cloud deployment and operations",
+        "C": "Linux processes/ports/permissions/configuration, DNS/TLS, Docker images/networks/volumes and CI/CD. Connect approved compute, database and storage. Test health/readiness, rollback and restore. Know Kubernetes/IaC trade-offs.",
+        "D": "Linux; Docker; existing CI/cloud; Kubernetes/Terraform awareness"
+       }
+      },
+      {
+       "row": 16,
+       "cells": {
+        "A": "T12",
+        "B": "Technical solution design",
+        "C": "Choose conventional code, LLM, RAG or workflow from technical constraints. Document component/data flows, identity, integration contracts, failure modes and scaling assumptions. Defend trade-offs with working evidence.",
+        "D": "Architecture diagrams; decision notes; API contracts; test reports"
+       }
+      }
+     ]
+    },
+    {
+     "sheet": "Theory",
+     "title": "Optional prerequisite bridges",
+     "note": "Optional prerequisite bridges. Select only gaps shown by the entry check.",
+     "columns": [
+      {
+       "col": "A",
+       "label": "ID"
+      },
+      {
+       "col": "B",
+       "label": "Path"
+      },
+      {
+       "col": "C",
+       "label": "Technical topic"
+      },
+      {
+       "col": "D",
+       "label": "Concepts to refresh"
+      },
+      {
+       "col": "E",
+       "label": "Tools / technologies"
+      }
+     ],
+     "rows": [
+      {
+       "row": 21,
+       "cells": {
+        "A": "B01",
+        "B": "Optional bridge",
+        "C": "Python interoperability",
+        "D": "Refresh Python types, packages, environments, exceptions and async where needed. Map existing Java/Spring or TypeScript knowledge to the reference AI service.",
+        "E": "Python 3; existing editor/package tooling"
+       }
+      },
+      {
+       "row": 22,
+       "cells": {
+        "A": "B02",
+        "B": "Optional bridge",
+        "C": "API and automated tests",
+        "D": "Refresh HTTP/JSON, Git, typed contracts, fixtures and API tests. A clean checkout should run and catch a seeded defect.",
+        "E": "Git; FastAPI/Pydantic; pytest or existing equivalents"
+       }
+      },
+      {
+       "row": 23,
+       "cells": {
+        "A": "B03",
+        "B": "Optional bridge",
+        "C": "SQL and data boundaries",
+        "D": "Refresh joins, indexes, transactions, parameterized queries and user-scoped reads before retrieval work.",
+        "E": "PostgreSQL; SQL; synthetic accounts"
+       }
+      },
+      {
+       "row": 24,
+       "cells": {
+        "A": "B04",
+        "B": "Optional bridge",
+        "C": "Containers and async services",
+        "D": "Refresh Docker, configuration/secrets, timeouts, background jobs, retries and cancellation before deployment.",
+        "E": "Docker; existing runtime; mock dependencies"
+       }
+      }
+     ]
+    },
+    {
+     "sheet": "Theory",
+     "title": "Reference basis and technical documentation",
+     "note": null,
+     "columns": [
+      {
+       "col": "A",
+       "label": "Type"
+      },
+      {
+       "col": "C",
+       "label": "Reference"
+      }
+     ],
+     "rows": [
+      {
+       "row": 30,
+       "cells": {
+        "A": "API reference",
+        "C": "FastAPI tutorial: https://fastapi.tiangolo.com/tutorial/",
+        "title": "FastAPI tutorial",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+       }
+      },
+      {
+       "row": 31,
+       "cells": {
+        "A": "Retrieval reference",
+        "C": "pgvector documentation: https://github.com/pgvector/pgvector",
+        "title": "pgvector documentation",
+        "url": "https://github.com/pgvector/pgvector"
+       }
+      },
+      {
+       "row": 32,
+       "cells": {
+        "A": "Workflow reference",
+        "C": "LangGraph overview: https://docs.langchain.com/oss/python/langgraph/overview",
+        "title": "LangGraph overview",
+        "url": "https://docs.langchain.com/oss/python/langgraph/overview"
+       }
+      },
+      {
+       "row": 33,
+       "cells": {
+        "A": "Telemetry reference",
+        "C": "OpenTelemetry documentation: https://opentelemetry.io/docs/",
+        "title": "OpenTelemetry documentation",
+        "url": "https://opentelemetry.io/docs/"
+       }
+      },
+      {
+       "row": 34,
+       "cells": {
+        "A": "Security reference",
+        "C": "OWASP Gen AI risks: https://genai.owasp.org/llm-top-10/",
+        "title": "OWASP Gen AI risks",
+        "url": "https://genai.owasp.org/llm-top-10/"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Practical",
+   "sections": [
+    {
+     "sheet": "Practical",
+     "title": "Practical: progressive sample projects",
+     "note": null,
+     "columns": [
+      {
+       "col": "A",
+       "label": "ID"
+      },
+      {
+       "col": "B",
+       "label": "Project"
+      },
+      {
+       "col": "C",
+       "label": "Sample build"
+      },
+      {
+       "col": "D",
+       "label": "Acceptance evidence"
+      }
+     ],
+     "rows": [
+      {
+       "row": 5,
+       "cells": {
+        "A": "P01",
+        "B": "Authenticated document + LLM service",
+        "C": "Extend a starter service with authenticated upload, metadata persistence, a background job/status API and typed incident extraction. Add streamed output or progress handling using supplied synthetic fixtures.",
+        "D": "Fresh checkout and auth/validation tests pass. Invalid uploads and model failures fail safely. Persist job state. Verify partial/cancelled streams and compare baseline/held-out results."
+       }
+      },
+      {
+       "row": 6,
+       "cells": {
+        "A": "P02",
+        "B": "Access-aware knowledge assistant",
+        "C": "Extend P01 with repeatable parsing, chunking and retrieval over synthetic manuals. Compare chunking/search choices and test whether reranking helps. Return grounded answers with citations.",
+        "D": "Measure retrieval and answer quality separately. Citations support claims. Verify user/tenant isolation, corpus updates and deletion. Explain OCR/parsing failures and unsupported answers."
+       }
+      },
+      {
+       "row": 7,
+       "cells": {
+        "A": "P03",
+        "B": "LangGraph enterprise workflow",
+        "C": "Extend P02 with two safe mock tools, identity propagation, an event/webhook and an approval-protected simulated action. Use explicit LangGraph state, routing and checkpoint recovery.",
+        "D": "Invalid tools/arguments and denied identities fail. Signed-event and duplicate tests pass. Rejected actions stay unexecuted. Resume/replay is safe and step/time/cost limits stop loops."
+       }
+      },
+      {
+       "row": 8,
+       "cells": {
+        "A": "P04",
+        "B": "Production controls and diagnostics",
+        "C": "Harden P03 using a threat model, control/failure matrix and adversarial fixtures. Inject provider/tool/database faults. Compare caching, concurrency or batching under a stated workload.",
+        "D": "Critical security tests pass. Show bounded retries, fallback and safe failure. Redacted traces reconstruct faults. Report task quality, action accuracy, p95 latency and cost with remaining failures."
+       }
+      },
+      {
+       "row": 9,
+       "cells": {
+        "A": "P05",
+        "B": "Enterprise operations capstone",
+        "C": "Package the same system with CI and deploy to an approved sandbox. Produce component/integration diagrams, identity/data flows and technical decision notes. Rehearse alerting, rollback and restore.",
+        "D": "Another engineer reproduces the service, regression suite and fresh final holdout. Verify health/readiness, audit events and recovery. Defend architecture, security and capacity assumptions."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
